@@ -37,22 +37,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    // <ClerkProvider>
-    //   <html lang="en">
-    //     <body className={`${interFont.className} ${barlowFont.variable}`}>
-    //       <ModalProvider>{children}</ModalProvider>
-    //       <Toaster />
-    //       <SonnerToaster position="bottom-left" />
-    //     </body>
-    //   </html>
-    // </ClerkProvider>
-
-    <html lang="en">
-      <body
-        className={`${barlowFont.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
+     <ClerkProvider>
+      <html lang="en">
+        <body className={`${interFont.className} ${barlowFont.variable}`}>
+          <ModalProvider>{children}</ModalProvider>
+          <Toaster />
+          <SonnerToaster position="bottom-left" />
+        </body>
+      </html>
+    </ClerkProvider>
   );
 }

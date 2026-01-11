@@ -33,8 +33,8 @@ export default async function HomePage() {
 
   return (
     <>
-      {/* <Header />
-      <CategoriesHeader /> */}
+      <Header />
+      {/* <CategoriesHeader /> */}
       {/* <div className="relative w-full">
         <Sideline />
 

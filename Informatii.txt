@@ -1,0 +1,49 @@
+
+
+3 -Synchronizing Data Between Clerk and Your Database Using Webhooks
+
+Instalam Ngrok
+Ne ducem pe https://dashboard.ngrok.com/get-started/setup/windows
+Ne logam cu react.aplic@gmail.com
+ngrok config add-authtoken 387Z6LSHL5yMb88y00VvDJ7QPmS_3ds2FqR1aA7BYUmUMWXmZ
+
+C:\WINDOWS\system32>ngrok config add-authtoken 387Z6LSHL5yMb88y00VvDJ7QPmS_3ds2FqR1aA7BYUmUMWXmZ
+Authtoken saved to configuration file: C:\Users\georgepetru\AppData\Local/ngrok/ngrok.yml
+
+S-a creat acest domeniu ce va fi al meu pt totdeuna: 
+Domain
+heftiest-flimsies-tucker.ngrok-free.devCopy domain heftiest-flimsies-tucker.ngrok-free.dev
+ID
+rd_387Z6omCo94Q3I8NotmMNphsrweCopy ID
+Region
+Global
+Description
+Your dev domain
+Created
+Jan 11, 2026 7:26 PM
+Metadata
+0 bytes
+Status
+0 Endpoints
+
+in consola ngrok
+ngrok http --domain=heftiest-flimsies-tucker.ngrok-free.dev 3000
+ne va apare:
+Session Status                online                                                                                    
+Account                       reactaplic@gmail.com (Plan: Free)                                                         
+Update                        update available (version 3.34.1, Ctrl-U to update)                                       
+Version                       3.24.0-msix                                                                               
+Region                        Europe (eu)                                                                               
+Latency                       64ms                                                                                      
+Web Interface                 http://127.0.0.1:4040                                                                     
+Forwarding                    https://heftiest-flimsies-tucker.ngrok-free.dev -> http://localhost:3000     
+
+de aici copiem ce este in     Forwarding adica  https://heftiest-flimsies-tucker.ngrok-free.dev
+Cand accesam acest site e ca si cum am accesat siteul nostru gata publicat
+Si practic in acea consola grok putem vedea toate comenzile cater site (get etc)
+
+Ne duce pe siteul https://dashboard.clerk.com/ unde avem situatia cu conexiunea
+Nu am gsit unde sunt webhooks insa am pus direct:
+https://dashboard.clerk.com/apps/app_37wTkybfnUKhiHMRB93aM2U5Caw/instances/ins_37wTkvZVmC2FVAquQbAyVCQzj0M/webhooks
+
+                                                                                                                               Connections                   ttl     opn     rt1     rt5     p50     p90                                                                             8       1       0.03    0.02    2.74    12.88  
